@@ -1,0 +1,9 @@
+ .display {
+  display: block;
+  background: lightpink;
+
+  .block {
+    display: block;
+    background: lightblue;
+  }
+ }
